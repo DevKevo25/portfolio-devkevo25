@@ -1,0 +1,10 @@
+.header{
+    text-align: center;
+}
+.header h1{
+    background: linear-gradient(blue, black);
+    display: inline;
+    margin-top: 1rem;
+    background-clip: text;
+    color: transparent;
+}

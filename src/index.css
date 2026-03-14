@@ -1,0 +1,25 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  font-family: 'Poppins', sans-serif;
+}
+
+:root {
+  --bg-color: #e0e5ec;
+  --text-color: #323335;
+  --light-shadow: #ffffff;
+  --dark-shadow: #bec2c8; 
+  
+  --neu-outset: 8px 8px 16px var(--dark-shadow), 
+                -8px -8px 16px var(--light-shadow);
+                
+  --neu-inset: inset 8px 8px 16px var(--dark-shadow), 
+               inset -8px -8px 16px var(--light-shadow);
+}
+
+body {
+  background-color: var(--bg-color);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
